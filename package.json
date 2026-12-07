@@ -1,0 +1,22 @@
+{
+  "name": "mcp-cognitive-assessment-prep",
+  "version": "1.0.0",
+  "description": "MCP server for pre-employment cognitive game assessment guides and browser simulator links.",
+  "type": "module",
+  "bin": {
+    "mcp-cognitive-assessment-prep": "./index.js"
+  },
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "hirevue",
+    "arctic-shores",
+    "cognitive-assessment",
+    "career"
+  ],
+  "license": "MIT",
+  "homepage": "https://gameassessmentpractice.com"
+}
